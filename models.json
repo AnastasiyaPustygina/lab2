@@ -1,0 +1,41 @@
+{
+  "models": [
+    {
+      "name": "gigachat",
+      "developer": "Сбер",
+      "provider": "gigachat",
+      "model": "GigaChat-2-Pro",
+      "scope": "GIGACHAT_API_PERS",
+      "api_key_env": "GIGACHAT_AUTH_KEY",
+      "price_in_per_m": 0.0,
+      "price_out_per_m": 0.0
+    },
+    {
+      "name": "deepseek",
+      "developer": "DeepSeek",
+      "base_url": "https://api.deepseek.com",
+      "api_key_env": "DEEPSEEK_API_KEY",
+      "model": "ВПИШИТЕ_ТОЧНЫЙ_ID_МОДЕЛИ",
+      "price_in_per_m": 0.0,
+      "price_out_per_m": 0.0
+    },
+    {
+      "name": "gemini",
+      "developer": "Google",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
+      "api_key_env": "GEMINI_API_KEY",
+      "model": "ВПИШИТЕ_ТОЧНЫЙ_ID_МОДЕЛИ",
+      "price_in_per_m": 0.0,
+      "price_out_per_m": 0.0
+    },
+    {
+      "name": "local",
+      "developer": "Локальная (Ollama)",
+      "base_url": "http://localhost:11434/v1",
+      "api_key_env": "OLLAMA_API_KEY",
+      "model": "ВПИШИТЕ_ИМЯ_МОДЕЛИ_В_OLLAMA",
+      "price_in_per_m": 0.0,
+      "price_out_per_m": 0.0
+    }
+  ]
+}
